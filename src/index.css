@@ -1,0 +1,97 @@
+@import "tailwindcss";
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #F7EFE2;
+  background-image:
+    radial-gradient(rgba(158, 75, 24, 0.08) 1px, transparent 1px),
+    radial-gradient(at 10% 10%, rgba(245, 206, 140, 0.55) 0px, transparent 50%),
+    radial-gradient(at 90% 15%, rgba(238, 178, 154, 0.40) 0px, transparent 48%),
+    radial-gradient(at 50% 90%, rgba(226, 190, 148, 0.45) 0px, transparent 55%);
+  background-size: 28px 28px, 100% 100%, 100% 100%, 100% 100%;
+  background-attachment: fixed;
+  color: #3B2314;
+  font-family: "Plus Jakarta Sans", sans-serif;
+}
+
+.font-serif-display {
+  font-family: "Fraunces", serif;
+}
+
+.font-hand {
+  font-family: "Caveat", cursive;
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes floatSlow {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-9px);
+  }
+}
+
+@keyframes driftSlow {
+  0%, 100% {
+    transform: translate(0px, 0px) scale(1);
+  }
+  50% {
+    transform: translate(30px, -25px) scale(1.08);
+  }
+}
+
+@keyframes pulseRing {
+  0% {
+    transform: scale(0.95);
+    box-shadow: 0 0 0 0 rgba(30, 126, 72, 0.6);
+  }
+  70% {
+    transform: scale(1);
+    box-shadow: 0 0 0 14px rgba(30, 126, 72, 0);
+  }
+  100% {
+    transform: scale(0.95);
+    box-shadow: 0 0 0 0 rgba(30, 126, 72, 0);
+  }
+}
+
+.animate-fade-up {
+  animation: fadeUp 0.7s ease-out forwards;
+}
+
+.animate-float {
+  animation: floatSlow 3.2s ease-in-out infinite;
+}
+
+.animate-drift {
+  animation: driftSlow 12s ease-in-out infinite;
+}
+
+.animate-pulse-ring {
+  animation: pulseRing 2.2s infinite;
+}
+
+.quilted-bg {
+  background-color: #F5EFE1;
+  background-image:
+    linear-gradient(135deg, rgba(158, 75, 24, 0.12) 25%, transparent 25%),
+    linear-gradient(225deg, rgba(158, 75, 24, 0.12) 25%, transparent 25%),
+    linear-gradient(45deg, rgba(158, 75, 24, 0.12) 25%, transparent 25%),
+    linear-gradient(315deg, rgba(158, 75, 24, 0.12) 25%, #F5EFE1 25%);
+  background-position: 20px 0, 20px 0, 0 0, 0 0;
+  background-size: 40px 40px;
+}
